@@ -1,0 +1,22 @@
+# Respaldos y archivos pesados no requeridos en producción
+images_originals/
+images_editorial/
+
+# Exportación original y fuentes de catálogo
+whatsapp-export-original.html
+WhatsApp Image *.jpeg
+items.csv
+items.xlsx
+items.json
+convert_to_webp.py
+
+# Logos antiguos / sin optimizar
+logo.jpg
+logo.webp
+logo-vivero.png
+
+# Temporales del sistema y Python
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

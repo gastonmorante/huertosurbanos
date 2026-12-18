@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: huertos-urbanos-pdc
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /images/*
+        name: Cache-Control
+        value: public, max-age=2592000, immutable
+      - path: /*.webp
+        name: Cache-Control
+        value: public, max-age=2592000, immutable
+      - path: /*.png
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /*.css
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /*.js
+        name: Cache-Control
+        value: public, max-age=86400
